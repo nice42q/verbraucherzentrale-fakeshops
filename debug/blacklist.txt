@@ -3,17 +3,7 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1264 historical domains from archive.
+# [INFO]    Loaded 1274 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 107 clean and validated domains on VZ page.
-# [STATS]   Identified 10 BRAND NEW domains! Updating files...
-# [NEW]      -> bubelles.com
-# [NEW]      -> cravhaus.myshopify.com
-# [NEW]      -> garantie2ans.com
-# [NEW]      -> grainpathlab.eu.cc
-# [NEW]      -> herzstueckkueche.de
-# [NEW]      -> kartensammlungen.com
-# [NEW]      -> rbotik.shop
-# [NEW]      -> scarmoda.com
-# [NEW]      -> srcrqycw.shop
-# [NEW]      -> vurida.com
+# [INFO]    Found 102 clean and validated domains on VZ page.
+# [STATS]   No new domains found today. Archive is up-to-date. Skipping file updates.
