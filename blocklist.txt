@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-11-28 12:46:18 UTC
+# Last update: 2026-12-01 22:19:27 UTC
 #
-# Total archived domains:    1274
-# New domains added today:   10
+# Total archived domains:    1278
+# New domains added today:   4
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -886,6 +886,7 @@
 ||nordhaus-handel.de^
 ||nordic-pellets.de^
 ||nordtaschen.de^
+||nordtiva.de^
 ||nordza.de^
 ||northkayak.de^
 ||norvahaus.de^
@@ -980,6 +981,7 @@
 ||raumnote.de^
 ||rbotik.shop^
 ||rbpelleteck.com^
+||rebocas.de^
 ||rechtsanwalt-sirrenberg.de^
 ||rechtskanzlei-karls.de^
 ||redlich-becker.de^
@@ -1101,6 +1103,7 @@
 ||stg-beratung.de^
 ||stiefelwerkstatt.shop^
 ||stilwerk.shop^
+||store.corvinexo.com^
 ||store.egypr.com^
 ||store.elmleigha.com^
 ||store.elvaritaro.com^
@@ -1142,6 +1145,7 @@
 ||thevintagefactory.de^
 ||tickgreen.net^
 ||tischlereijache-shop.de^
+||tkmatt.com^
 ||tkpelletsgmbh.de^
 ||tojo-heizoel.de^
 ||tokietmo.shop^
