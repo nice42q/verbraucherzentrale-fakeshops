@@ -355,6 +355,7 @@ emma-amsterdam.com
 emma-wellington.com
 emmakeller.de
 energie-schnell.com
+energiehofvahle.de
 energiepreise24.com
 engelhardt-holzhandlung.de
 ennssale.shop
@@ -435,6 +436,7 @@ frischedec.com
 frischedecke.com
 fumot-shop.de
 fumotde.de
+funda-mosemann.de
 fundfjord.com
 furneo-handel.com
 furnilivora.com
@@ -757,6 +759,7 @@ luis-software.de
 lunalli.de
 lunaxadv.myshopify.com
 luvikar.com
+luxwaynordic.de
 m.sakerplus.de
 maatfusion.com
 machinery-technologyeuropeltd.de
@@ -921,6 +924,7 @@ pedalpalast.de
 pellet-werk.com
 pelletkontor.de
 pelletkraft.de
+pelletmarkts.de
 pelletpoint77gmbh.de
 pellets-anhanger-premium.de
 pellets-maschinen.de
@@ -958,6 +962,7 @@ qpgkzptk.shop
 qrlsvssy.shop
 quarvesta.shop
 quellshop.de
+ra-hartmann.org
 ra-owl.de
 rabattkorb.de
 rachow-handel.com
@@ -972,6 +977,7 @@ raumnote.de
 rbotik.shop
 rbpelleteck.com
 rebocas.de
+rebocas.shop
 rechtsanwalt-sirrenberg.de
 rechtskanzlei-karls.de
 redlich-becker.de
@@ -1208,12 +1214,14 @@ vurida.com
 vuubdofp.shop
 vynxaria.com
 waerme-pumpen24.de
+waldflamma.com
 waldmannmode.de
 wampole.de
 wampole.shop
 wandtopay.com
 waschmaschinen-spezialist.de
 wasser-kaiser.com
+watch-zorlu.de
 wealthicatorplattform.de
 weber-baumarkt.com
 weikershem.de
@@ -1223,6 +1231,7 @@ welttrikot.com
 wensauer-holz.com
 werkelio.de
 werkerswelt-moelln.de
+werksrader24.de
 werksraeder-24.de
 werkstoffholz.de
 werkswagen-porsche.de
@@ -1253,6 +1262,7 @@ wohnelva.de
 wohnenideenalltag.com
 wolle-weinreich-muehlhausen.de
 wood-line24.de
+woodhouse-betrieb-de.com
 wooud.de
 work-co.de
 workco.de

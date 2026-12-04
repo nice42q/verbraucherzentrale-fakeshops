@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-01 22:19:27 UTC
+# Last update: 2026-12-04 05:00:49 UTC
 #
-# Total archived domains:    1278
-# New domains added today:   4
+# Total archived domains:    1288
+# New domains added today:   10
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -365,6 +365,7 @@
 ||emma-wellington.com^
 ||emmakeller.de^
 ||energie-schnell.com^
+||energiehofvahle.de^
 ||energiepreise24.com^
 ||engelhardt-holzhandlung.de^
 ||ennssale.shop^
@@ -445,6 +446,7 @@
 ||frischedecke.com^
 ||fumot-shop.de^
 ||fumotde.de^
+||funda-mosemann.de^
 ||fundfjord.com^
 ||furneo-handel.com^
 ||furnilivora.com^
@@ -767,6 +769,7 @@
 ||lunalli.de^
 ||lunaxadv.myshopify.com^
 ||luvikar.com^
+||luxwaynordic.de^
 ||m.sakerplus.de^
 ||maatfusion.com^
 ||machinery-technologyeuropeltd.de^
@@ -931,6 +934,7 @@
 ||pellet-werk.com^
 ||pelletkontor.de^
 ||pelletkraft.de^
+||pelletmarkts.de^
 ||pelletpoint77gmbh.de^
 ||pellets-anhanger-premium.de^
 ||pellets-maschinen.de^
@@ -968,6 +972,7 @@
 ||qrlsvssy.shop^
 ||quarvesta.shop^
 ||quellshop.de^
+||ra-hartmann.org^
 ||ra-owl.de^
 ||rabattkorb.de^
 ||rachow-handel.com^
@@ -982,6 +987,7 @@
 ||rbotik.shop^
 ||rbpelleteck.com^
 ||rebocas.de^
+||rebocas.shop^
 ||rechtsanwalt-sirrenberg.de^
 ||rechtskanzlei-karls.de^
 ||redlich-becker.de^
@@ -1218,12 +1224,14 @@
 ||vuubdofp.shop^
 ||vynxaria.com^
 ||waerme-pumpen24.de^
+||waldflamma.com^
 ||waldmannmode.de^
 ||wampole.de^
 ||wampole.shop^
 ||wandtopay.com^
 ||waschmaschinen-spezialist.de^
 ||wasser-kaiser.com^
+||watch-zorlu.de^
 ||wealthicatorplattform.de^
 ||weber-baumarkt.com^
 ||weikershem.de^
@@ -1233,6 +1241,7 @@
 ||wensauer-holz.com^
 ||werkelio.de^
 ||werkerswelt-moelln.de^
+||werksrader24.de^
 ||werksraeder-24.de^
 ||werkstoffholz.de^
 ||werkswagen-porsche.de^
@@ -1263,6 +1272,7 @@
 ||wohnenideenalltag.com^
 ||wolle-weinreich-muehlhausen.de^
 ||wood-line24.de^
+||woodhouse-betrieb-de.com^
 ||wooud.de^
 ||work-co.de^
 ||workco.de^
