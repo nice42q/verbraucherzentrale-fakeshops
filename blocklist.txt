@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-04 05:00:49 UTC
+# Last update: 2026-12-05 13:01:16 UTC
 #
-# Total archived domains:    1288
-# New domains added today:   10
+# Total archived domains:    1319
+# New domains added today:   31
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -60,6 +60,7 @@
 ||arueci.com^
 ||ascherslebener-holzhandel.de^
 ||astragroupholding.com^
+||atheim.de^
 ||atlascontainerlogistikgmbh.de^
 ||audi-services.com^
 ||auktionshaus-reichmann.de^
@@ -85,6 +86,8 @@
 ||bagtrendshop.com^
 ||bahntechnik-garten.de^
 ||bakta8.myshopify.com^
+||balkonstrim.com^
+||balkunstrom.com^
 ||ballqen.com^
 ||bargainbayou.com^
 ||batterie-industrie-germany.de^
@@ -135,6 +138,7 @@
 ||biokontor.shop^
 ||birnerforsttechnik.de^
 ||bitloonx.de^
+||bk-versand.de^
 ||blasgarten.de^
 ||bloemker-holz.de^
 ||boatpumpzone.com^
@@ -148,6 +152,7 @@
 ||boxtrail.de^
 ||bpbioheat.de^
 ||braunsale.de^
+||bravoonex.shop^
 ||brenner-berlin.com^
 ||brennholz-anhaenger.de^
 ||brennholz-bernd.com^
@@ -257,6 +262,7 @@
 ||dasoo.de^
 ||datenfin.de^
 ||davesbiomarkt.de^
+||dc-versand.de^
 ||de-leipzig.de^
 ||de.bio-brennholz.de^
 ||de.novintra.shop^
@@ -341,6 +347,7 @@
 ||edelmetallshop24.com^
 ||edelrhein-metalle.de^
 ||edelstil.shop^
+||edlightberlin.de^
 ||eg-tradeshop.com^
 ||ehspelletsgmbh.de^
 ||einfach-oel.com^
@@ -441,6 +448,8 @@
 ||flyerfahrrad.com^
 ||forsage-gartenkauf.com^
 ||forstbedarf-blessing.de^
+||forstbetrieb-rau.de^
+||franke-kaufhaus.de^
 ||frankefahrrad.de^
 ||frischedec.com^
 ||frischedecke.com^
@@ -457,6 +466,7 @@
 ||gaborschuhe.com^
 ||gaborshoesisrael.com^
 ||gaborshops.com^
+||gamefusioners.com^
 ||gap-outlet.de^
 ||garage-autosteve.com^
 ||garantie2ans.com^
@@ -549,6 +559,7 @@
 ||hauke-verteilung.com^
 ||haus-apotheke.eu^
 ||hausandwerk.com^
+||hausaura.de^
 ||hausgeratewelt.com^
 ||haushaltsgeraete-profis.de^
 ||haushaltswarendiscount.shop^
@@ -571,6 +582,7 @@
 ||heizoel-bio.com^
 ||heizoel-classic.com^
 ||heizoel-discount.de^
+||heizoel-flink.de^
 ||heizoel-fuchs24.de^
 ||heizoel-genial.com^
 ||heizoel-online.com^
@@ -659,6 +671,7 @@
 ||joeholz.com^
 ||johdorbrennholz.com^
 ||jordanmania.de^
+||joreniva.com^
 ||josef-gartentechnik.de^
 ||jubin-bicycle.com^
 ||julia-madrid.com^
@@ -734,6 +747,7 @@
 ||kuk-kaffee.de^
 ||kullerpfote.store^
 ||kuriovault.com^
+||kuzvdlc.com^
 ||labexholz.de^
 ||lamerahomemobel.shop^
 ||lan-gensallz.com^
@@ -743,6 +757,7 @@
 ||lanyera.com^
 ||larc90.myshopify.com^
 ||larshamburg.com^
+||laserie50.com^
 ||lasten-anhanger.com^
 ||laufstyle.com^
 ||leagpellts.de^
@@ -804,10 +819,12 @@
 ||martml.com^
 ||maschine1shop.com^
 ||maschinenbau-stripegmbh.de^
+||matratzeca.com^
 ||maxcapitalkredit.de^
 ||maxtono.de^
 ||maycoffeehouse.shop^
 ||mayer-geraete24.de^
+||mc-werkzeuge-ug.com^
 ||mediamarkt-gg.de^
 ||meifenspiel.com^
 ||mein.lhk.de-plushilfe.com^
@@ -818,6 +835,7 @@
 ||meistervolt.de^
 ||mekura.de^
 ||melano-berlin.com^
+||meloni2.com^
 ||midea-europa.de^
 ||midea-klima.de^
 ||midea-klimaanlage.de^
@@ -912,6 +930,8 @@
 ||olivercabelldeutschland.de^
 ||olivia-leeds.com^
 ||one-outlet.shop^
+||online-homeshop.de^
+||onlinehomeshop.com^
 ||onmycat.com^
 ||onxouiwn.shop^
 ||ophirum-web.de^
@@ -938,6 +958,7 @@
 ||pelletpoint77gmbh.de^
 ||pellets-anhanger-premium.de^
 ||pellets-maschinen.de^
+||pelloggmbh.de^
 ||pepestiershop.com^
 ||peptide-shop.org^
 ||pfannendeck.de^
@@ -957,10 +978,12 @@
 ||praxisklinik-muelheim.de^
 ||prazisionsteile.com^
 ||premieumgmbh.de^
+||presta-bois.com^
 ||prestigemetalle.de^
 ||priceannihilator.com^
 ||primini.shop^
 ||print-1.com^
+||proconfort-sas.com^
 ||profibrennde.com^
 ||profitipp5.de^
 ||pronetivaro.com^
@@ -1023,6 +1046,7 @@
 ||rundumstrikot.de^
 ||sabineheidelberg.de^
 ||sabrobrand.shop^
+||sagewerkdumler.com^
 ||saia-maschinen.com^
 ||salessee.shop^
 ||samoonde.com^
@@ -1042,6 +1066,7 @@
 ||schmidts-handel.de^
 ||schmitz-bio-ol.de^
 ||schnellenberger-haus.de^
+||schnurrbande.shop^
 ||schuhhaus-greten.de^
 ||schumann-markt.com^
 ||scierie-garmier.de^
@@ -1097,6 +1122,7 @@
 ||srcrqycw.shop^
 ||stadlwerk.de^
 ||stadsug.com^
+||stahlprofi24.com^
 ||stammholz-forest.com^
 ||stammholz-gmbh.com^
 ||starkg.de^
@@ -1206,6 +1232,7 @@
 ||vircomtechnik.de^
 ||vision-velo.com^
 ||vitrinaox.de^
+||vitus-hamburg.de^
 ||vkjfjdqy.shop^
 ||vnpsfyme.shop^
 ||vogeler-technik.de^
@@ -1217,6 +1244,7 @@
 ||voltradbike.de^
 ||voltrevier.de^
 ||volturexa.de^
+||voltuva.de^
 ||vone-shop.com^
 ||vornelaki.com^
 ||vorwerk-tm.de^
@@ -1271,6 +1299,7 @@
 ||wohnelva.de^
 ||wohnenideenalltag.com^
 ||wolle-weinreich-muehlhausen.de^
+||wollewerk.com^
 ||wood-line24.de^
 ||woodhouse-betrieb-de.com^
 ||wooud.de^
@@ -1284,6 +1313,7 @@
 ||yonexs.at^
 ||ysa-handels.com^
 ||yzorigwl.shop^
+||zalurexen.com^
 ||zauberbeam.de^
 ||zeigebericht.de^
 ||zenpa.shop^
@@ -1295,4 +1325,5 @@
 ||zoofaster.de^
 ||zorilenta.com^
 ||zovrilo.com^
+||zubehorizon.de^
 ||zvelonium.de^

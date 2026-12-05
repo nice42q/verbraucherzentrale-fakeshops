@@ -3,17 +3,38 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1278 historical domains from archive.
+# [INFO]    Loaded 1288 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 99 clean and validated domains on VZ page.
-# [STATS]   Identified 10 BRAND NEW domains! Updating files...
-# [NEW]      -> energiehofvahle.de
-# [NEW]      -> funda-mosemann.de
-# [NEW]      -> luxwaynordic.de
-# [NEW]      -> pelletmarkts.de
-# [NEW]      -> ra-hartmann.org
-# [NEW]      -> rebocas.shop
-# [NEW]      -> waldflamma.com
-# [NEW]      -> watch-zorlu.de
-# [NEW]      -> werksrader24.de
-# [NEW]      -> woodhouse-betrieb-de.com
+# [INFO]    Found 130 clean and validated domains on VZ page.
+# [STATS]   Identified 31 BRAND NEW domains! Updating files...
+# [NEW]      -> atheim.de
+# [NEW]      -> balkonstrim.com
+# [NEW]      -> balkunstrom.com
+# [NEW]      -> bk-versand.de
+# [NEW]      -> bravoonex.shop
+# [NEW]      -> dc-versand.de
+# [NEW]      -> edlightberlin.de
+# [NEW]      -> forstbetrieb-rau.de
+# [NEW]      -> franke-kaufhaus.de
+# [NEW]      -> gamefusioners.com
+# [NEW]      -> hausaura.de
+# [NEW]      -> heizoel-flink.de
+# [NEW]      -> joreniva.com
+# [NEW]      -> kuzvdlc.com
+# [NEW]      -> laserie50.com
+# [NEW]      -> matratzeca.com
+# [NEW]      -> mc-werkzeuge-ug.com
+# [NEW]      -> meloni2.com
+# [NEW]      -> online-homeshop.de
+# [NEW]      -> onlinehomeshop.com
+# [NEW]      -> pelloggmbh.de
+# [NEW]      -> presta-bois.com
+# [NEW]      -> proconfort-sas.com
+# [NEW]      -> sagewerkdumler.com
+# [NEW]      -> schnurrbande.shop
+# [NEW]      -> stahlprofi24.com
+# [NEW]      -> vitus-hamburg.de
+# [NEW]      -> voltuva.de
+# [NEW]      -> wollewerk.com
+# [NEW]      -> zalurexen.com
+# [NEW]      -> zubehorizon.de

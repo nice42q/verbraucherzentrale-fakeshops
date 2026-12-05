@@ -51,6 +51,7 @@
 0.0.0.0 arueci.com
 0.0.0.0 ascherslebener-holzhandel.de
 0.0.0.0 astragroupholding.com
+0.0.0.0 atheim.de
 0.0.0.0 atlascontainerlogistikgmbh.de
 0.0.0.0 audi-services.com
 0.0.0.0 auktionshaus-reichmann.de
@@ -76,6 +77,8 @@
 0.0.0.0 bagtrendshop.com
 0.0.0.0 bahntechnik-garten.de
 0.0.0.0 bakta8.myshopify.com
+0.0.0.0 balkonstrim.com
+0.0.0.0 balkunstrom.com
 0.0.0.0 ballqen.com
 0.0.0.0 bargainbayou.com
 0.0.0.0 batterie-industrie-germany.de
@@ -126,6 +129,7 @@
 0.0.0.0 biokontor.shop
 0.0.0.0 birnerforsttechnik.de
 0.0.0.0 bitloonx.de
+0.0.0.0 bk-versand.de
 0.0.0.0 blasgarten.de
 0.0.0.0 bloemker-holz.de
 0.0.0.0 boatpumpzone.com
@@ -139,6 +143,7 @@
 0.0.0.0 boxtrail.de
 0.0.0.0 bpbioheat.de
 0.0.0.0 braunsale.de
+0.0.0.0 bravoonex.shop
 0.0.0.0 brenner-berlin.com
 0.0.0.0 brennholz-anhaenger.de
 0.0.0.0 brennholz-bernd.com
@@ -248,6 +253,7 @@
 0.0.0.0 dasoo.de
 0.0.0.0 datenfin.de
 0.0.0.0 davesbiomarkt.de
+0.0.0.0 dc-versand.de
 0.0.0.0 de-leipzig.de
 0.0.0.0 de.bio-brennholz.de
 0.0.0.0 de.novintra.shop
@@ -332,6 +338,7 @@
 0.0.0.0 edelmetallshop24.com
 0.0.0.0 edelrhein-metalle.de
 0.0.0.0 edelstil.shop
+0.0.0.0 edlightberlin.de
 0.0.0.0 eg-tradeshop.com
 0.0.0.0 ehspelletsgmbh.de
 0.0.0.0 einfach-oel.com
@@ -432,6 +439,8 @@
 0.0.0.0 flyerfahrrad.com
 0.0.0.0 forsage-gartenkauf.com
 0.0.0.0 forstbedarf-blessing.de
+0.0.0.0 forstbetrieb-rau.de
+0.0.0.0 franke-kaufhaus.de
 0.0.0.0 frankefahrrad.de
 0.0.0.0 frischedec.com
 0.0.0.0 frischedecke.com
@@ -448,6 +457,7 @@
 0.0.0.0 gaborschuhe.com
 0.0.0.0 gaborshoesisrael.com
 0.0.0.0 gaborshops.com
+0.0.0.0 gamefusioners.com
 0.0.0.0 gap-outlet.de
 0.0.0.0 garage-autosteve.com
 0.0.0.0 garantie2ans.com
@@ -540,6 +550,7 @@
 0.0.0.0 hauke-verteilung.com
 0.0.0.0 haus-apotheke.eu
 0.0.0.0 hausandwerk.com
+0.0.0.0 hausaura.de
 0.0.0.0 hausgeratewelt.com
 0.0.0.0 haushaltsgeraete-profis.de
 0.0.0.0 haushaltswarendiscount.shop
@@ -562,6 +573,7 @@
 0.0.0.0 heizoel-bio.com
 0.0.0.0 heizoel-classic.com
 0.0.0.0 heizoel-discount.de
+0.0.0.0 heizoel-flink.de
 0.0.0.0 heizoel-fuchs24.de
 0.0.0.0 heizoel-genial.com
 0.0.0.0 heizoel-online.com
@@ -650,6 +662,7 @@
 0.0.0.0 joeholz.com
 0.0.0.0 johdorbrennholz.com
 0.0.0.0 jordanmania.de
+0.0.0.0 joreniva.com
 0.0.0.0 josef-gartentechnik.de
 0.0.0.0 jubin-bicycle.com
 0.0.0.0 julia-madrid.com
@@ -725,6 +738,7 @@
 0.0.0.0 kuk-kaffee.de
 0.0.0.0 kullerpfote.store
 0.0.0.0 kuriovault.com
+0.0.0.0 kuzvdlc.com
 0.0.0.0 labexholz.de
 0.0.0.0 lamerahomemobel.shop
 0.0.0.0 lan-gensallz.com
@@ -734,6 +748,7 @@
 0.0.0.0 lanyera.com
 0.0.0.0 larc90.myshopify.com
 0.0.0.0 larshamburg.com
+0.0.0.0 laserie50.com
 0.0.0.0 lasten-anhanger.com
 0.0.0.0 laufstyle.com
 0.0.0.0 leagpellts.de
@@ -795,10 +810,12 @@
 0.0.0.0 martml.com
 0.0.0.0 maschine1shop.com
 0.0.0.0 maschinenbau-stripegmbh.de
+0.0.0.0 matratzeca.com
 0.0.0.0 maxcapitalkredit.de
 0.0.0.0 maxtono.de
 0.0.0.0 maycoffeehouse.shop
 0.0.0.0 mayer-geraete24.de
+0.0.0.0 mc-werkzeuge-ug.com
 0.0.0.0 mediamarkt-gg.de
 0.0.0.0 meifenspiel.com
 0.0.0.0 mein.lhk.de-plushilfe.com
@@ -809,6 +826,7 @@
 0.0.0.0 meistervolt.de
 0.0.0.0 mekura.de
 0.0.0.0 melano-berlin.com
+0.0.0.0 meloni2.com
 0.0.0.0 midea-europa.de
 0.0.0.0 midea-klima.de
 0.0.0.0 midea-klimaanlage.de
@@ -903,6 +921,8 @@
 0.0.0.0 olivercabelldeutschland.de
 0.0.0.0 olivia-leeds.com
 0.0.0.0 one-outlet.shop
+0.0.0.0 online-homeshop.de
+0.0.0.0 onlinehomeshop.com
 0.0.0.0 onmycat.com
 0.0.0.0 onxouiwn.shop
 0.0.0.0 ophirum-web.de
@@ -929,6 +949,7 @@
 0.0.0.0 pelletpoint77gmbh.de
 0.0.0.0 pellets-anhanger-premium.de
 0.0.0.0 pellets-maschinen.de
+0.0.0.0 pelloggmbh.de
 0.0.0.0 pepestiershop.com
 0.0.0.0 peptide-shop.org
 0.0.0.0 pfannendeck.de
@@ -948,10 +969,12 @@
 0.0.0.0 praxisklinik-muelheim.de
 0.0.0.0 prazisionsteile.com
 0.0.0.0 premieumgmbh.de
+0.0.0.0 presta-bois.com
 0.0.0.0 prestigemetalle.de
 0.0.0.0 priceannihilator.com
 0.0.0.0 primini.shop
 0.0.0.0 print-1.com
+0.0.0.0 proconfort-sas.com
 0.0.0.0 profibrennde.com
 0.0.0.0 profitipp5.de
 0.0.0.0 pronetivaro.com
@@ -1014,6 +1037,7 @@
 0.0.0.0 rundumstrikot.de
 0.0.0.0 sabineheidelberg.de
 0.0.0.0 sabrobrand.shop
+0.0.0.0 sagewerkdumler.com
 0.0.0.0 saia-maschinen.com
 0.0.0.0 salessee.shop
 0.0.0.0 samoonde.com
@@ -1033,6 +1057,7 @@
 0.0.0.0 schmidts-handel.de
 0.0.0.0 schmitz-bio-ol.de
 0.0.0.0 schnellenberger-haus.de
+0.0.0.0 schnurrbande.shop
 0.0.0.0 schuhhaus-greten.de
 0.0.0.0 schumann-markt.com
 0.0.0.0 scierie-garmier.de
@@ -1088,6 +1113,7 @@
 0.0.0.0 srcrqycw.shop
 0.0.0.0 stadlwerk.de
 0.0.0.0 stadsug.com
+0.0.0.0 stahlprofi24.com
 0.0.0.0 stammholz-forest.com
 0.0.0.0 stammholz-gmbh.com
 0.0.0.0 starkg.de
@@ -1197,6 +1223,7 @@
 0.0.0.0 vircomtechnik.de
 0.0.0.0 vision-velo.com
 0.0.0.0 vitrinaox.de
+0.0.0.0 vitus-hamburg.de
 0.0.0.0 vkjfjdqy.shop
 0.0.0.0 vnpsfyme.shop
 0.0.0.0 vogeler-technik.de
@@ -1208,6 +1235,7 @@
 0.0.0.0 voltradbike.de
 0.0.0.0 voltrevier.de
 0.0.0.0 volturexa.de
+0.0.0.0 voltuva.de
 0.0.0.0 vone-shop.com
 0.0.0.0 vornelaki.com
 0.0.0.0 vorwerk-tm.de
@@ -1262,6 +1290,7 @@
 0.0.0.0 wohnelva.de
 0.0.0.0 wohnenideenalltag.com
 0.0.0.0 wolle-weinreich-muehlhausen.de
+0.0.0.0 wollewerk.com
 0.0.0.0 wood-line24.de
 0.0.0.0 woodhouse-betrieb-de.com
 0.0.0.0 wooud.de
@@ -1275,6 +1304,7 @@
 0.0.0.0 yonexs.at
 0.0.0.0 ysa-handels.com
 0.0.0.0 yzorigwl.shop
+0.0.0.0 zalurexen.com
 0.0.0.0 zauberbeam.de
 0.0.0.0 zeigebericht.de
 0.0.0.0 zenpa.shop
@@ -1286,4 +1316,5 @@
 0.0.0.0 zoofaster.de
 0.0.0.0 zorilenta.com
 0.0.0.0 zovrilo.com
+0.0.0.0 zubehorizon.de
 0.0.0.0 zvelonium.de
