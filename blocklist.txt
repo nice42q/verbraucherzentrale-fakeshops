@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-05 13:01:16 UTC
+# Last update: 2026-12-08 15:14:27 UTC
 #
-# Total archived domains:    1319
-# New domains added today:   31
+# Total archived domains:    1330
+# New domains added today:   11
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -65,6 +65,7 @@
 ||audi-services.com^
 ||auktionshaus-reichmann.de^
 ||auraverely.com^
+||ausdemhaeuschen-garbsen.de^
 ||auto-bund.com^
 ||auto-export-augsburg.de^
 ||autoforum-petersberg.de^
@@ -164,6 +165,7 @@
 ||brennholz-ws.de^
 ||brennholzangebot.com^
 ||brennholzbredemeier.com^
+||brennholzdesign-hendungen.de^
 ||brennholzgarten.de^
 ||brennholzgigant.de^
 ||brennholzhandelgerhold.com^
@@ -397,6 +399,7 @@
 ||euvendorshub.online^
 ||eventsamrhein.de^
 ||exklusivrad.de^
+||export24-shop.de^
 ||expressbrennholz.de^
 ||expresskaminholz24.de^
 ||extralangrotary.com^
@@ -694,6 +697,7 @@
 ||kaminexpertstore.com^
 ||kaminholz-wohnort.com^
 ||kaminholzhalstenbekgmbh.com^
+||kaminholzliebe.com^
 ||kaminoland.de^
 ||kanzlei-hexental.de^
 ||kanzlei-keller-luers.de^
@@ -721,6 +725,7 @@
 ||kkz-insolvenz.de^
 ||kkz-insolvenzrecht.de^
 ||klangaeder.com^
+||kleinaberfein-jessi.de^
 ||kleinre.myshopify.com^
 ||klenkholzag.de^
 ||klima-profi24.de^
@@ -998,6 +1003,7 @@
 ||ra-hartmann.org^
 ||ra-owl.de^
 ||rabattkorb.de^
+||rabbce.com^
 ||rachow-handel.com^
 ||racineelectromenager.com^
 ||rad-held.com^
@@ -1077,6 +1083,7 @@
 ||seidenblumen-ross.com^
 ||seifertundstil.de^
 ||seivkgbc.shop^
+||selfsurprise-bremen.de^
 ||serenorstock.com^
 ||servicehanschen-kg.com^
 ||shelterene.com^
@@ -1091,6 +1098,7 @@
 ||silberschmuckpro.com^
 ||silveraureus.com^
 ||sissoko-keita.com^
+||sistersfashionstyle.de^
 ||skinqira.de^
 ||skiwaxcare.com^
 ||sky-trikot-shop.de^
@@ -1185,6 +1193,7 @@
 ||tonerklick24.de^
 ||topeat.lightview.shop^
 ||tophoven-teilekfz.de^
+||torivano.shop^
 ||totsoo.com^
 ||touchedhome.shop^
 ||trailer-master.de^
@@ -1210,6 +1219,7 @@
 ||valaires.com^
 ||valuedealbox.com^
 ||vanessamaishop.de^
+||vanessas-kreativstueble.de^
 ||vanofashion.de^
 ||vape-de.de^
 ||varileoutdoors.shop^
@@ -1228,6 +1238,7 @@
 ||vidaserenahogar.com^
 ||viewhaushaltswaren.shop^
 ||villause.com^
+||villawuffgmbh.com^
 ||vircominfo.de^
 ||vircomtechnik.de^
 ||vision-velo.com^
