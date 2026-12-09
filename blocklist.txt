@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-08 15:14:27 UTC
+# Last update: 2026-12-09 17:42:20 UTC
 #
-# Total archived domains:    1330
-# New domains added today:   11
+# Total archived domains:    1334
+# New domains added today:   4
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -74,12 +74,14 @@
 ||autogalerie29.de^
 ||autohaus-temuer.de^
 ||autohistorik.de^
+||autohn.de^
 ||autonivo.de^
 ||autopark-groep.eu^
 ||autozubehormarkt.com^
 ||avelofahrrad.de^
 ||avezzanofahrrad.de^
 ||avientrix.de^
+||avitus-partners.de^
 ||aznshdxc.shop^
 ||b-chauffage.de^
 ||baboktransports.com^
@@ -154,6 +156,7 @@
 ||bpbioheat.de^
 ||braunsale.de^
 ||bravoonex.shop^
+||bremfeldkredit-kredit.de^
 ||brenner-berlin.com^
 ||brennholz-anhaenger.de^
 ||brennholz-bernd.com^
@@ -703,6 +706,7 @@
 ||kanzlei-keller-luers.de^
 ||kanzlei-neudeck.de^
 ||kanzlei-owl.com^
+||kanzlei-rinke.net^
 ||kanzleikonigstein.de^
 ||kartensammlungen.com^
 ||kartenschatz.shop^
