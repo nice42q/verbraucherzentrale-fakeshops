@@ -294,6 +294,7 @@
 0.0.0.0 derbyfahrrader.de
 0.0.0.0 derkundenclub.com
 0.0.0.0 dermavitalglow.com
+0.0.0.0 dethleffsen-brennholz.com
 0.0.0.0 deutchshop24.de
 0.0.0.0 deutsche-warentests.de
 0.0.0.0 deutschemobel.com
@@ -428,6 +429,7 @@
 0.0.0.0 festgeld-profis.de
 0.0.0.0 festgeldtracker.us.com
 0.0.0.0 feuer-und-holz.store
+0.0.0.0 feuerholz-sauerland.com
 0.0.0.0 feuerholzexpress.de
 0.0.0.0 feuerholzkiste.de
 0.0.0.0 feuerholzliebe.de
@@ -582,6 +584,7 @@
 0.0.0.0 heizoel-flink.de
 0.0.0.0 heizoel-fuchs24.de
 0.0.0.0 heizoel-genial.com
+0.0.0.0 heizoel-klassisch.com
 0.0.0.0 heizoel-online.com
 0.0.0.0 heizoel-preise.com
 0.0.0.0 heizoel-welle.de
@@ -608,6 +611,7 @@
 0.0.0.0 holz-wagner.com
 0.0.0.0 holzbriketts-profi.de
 0.0.0.0 holzcoins.com
+0.0.0.0 holzfeuerjosefus.de
 0.0.0.0 holzfeuerlust.de
 0.0.0.0 holzfurwinter.com
 0.0.0.0 holzgluck.de
@@ -661,6 +665,7 @@
 0.0.0.0 jcs-technologies.de
 0.0.0.0 jcs-technologies24.com
 0.0.0.0 jeehiova.com
+0.0.0.0 jenrich-holz.de
 0.0.0.0 jette-handel.de
 0.0.0.0 jh-machines-nord.com
 0.0.0.0 jhagriconseil.com
@@ -728,6 +733,7 @@
 0.0.0.0 klimacare24.shop
 0.0.0.0 klimatmas.com
 0.0.0.0 kmotorrad.de
+0.0.0.0 knuth-architektur.de
 0.0.0.0 kochmeister.store
 0.0.0.0 kopfhoererbasis.com
 0.0.0.0 koppermuller-markt.de
@@ -891,6 +897,7 @@
 0.0.0.0 ndb-shop.com
 0.0.0.0 nebelrad.de
 0.0.0.0 neology-stripe.de
+0.0.0.0 neoteq-one.com
 0.0.0.0 nestleovae.com
 0.0.0.0 nestmypad.com
 0.0.0.0 netzpro.shop
@@ -1081,8 +1088,11 @@
 0.0.0.0 selfsurprise-bremen.de
 0.0.0.0 serenorstock.com
 0.0.0.0 servicehanschen-kg.com
+0.0.0.0 shedrow.myshopify.com
 0.0.0.0 shelterene.com
 0.0.0.0 shevode.com
+0.0.0.0 shop.brennholzhartig.de
+0.0.0.0 shopmaniacs-store.myshopify.com
 0.0.0.0 shopnory.de
 0.0.0.0 shopunivers.de
 0.0.0.0 shujuwang.de
@@ -1332,4 +1342,5 @@
 0.0.0.0 zorilenta.com
 0.0.0.0 zovrilo.com
 0.0.0.0 zubehorizon.de
+0.0.0.0 zupro-handel.de
 0.0.0.0 zvelonium.de

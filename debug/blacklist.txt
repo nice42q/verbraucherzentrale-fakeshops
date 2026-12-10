@@ -3,11 +3,18 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1330 historical domains from archive.
+# [INFO]    Loaded 1334 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 120 clean and validated domains on VZ page.
-# [STATS]   Identified 4 BRAND NEW domains! Updating files...
-# [NEW]      -> autohn.de
-# [NEW]      -> avitus-partners.de
-# [NEW]      -> bremfeldkredit-kredit.de
-# [NEW]      -> kanzlei-rinke.net
+# [INFO]    Found 106 clean and validated domains on VZ page.
+# [STATS]   Identified 11 BRAND NEW domains! Updating files...
+# [NEW]      -> dethleffsen-brennholz.com
+# [NEW]      -> feuerholz-sauerland.com
+# [NEW]      -> heizoel-klassisch.com
+# [NEW]      -> holzfeuerjosefus.de
+# [NEW]      -> jenrich-holz.de
+# [NEW]      -> knuth-architektur.de
+# [NEW]      -> neoteq-one.com
+# [NEW]      -> shedrow.myshopify.com
+# [NEW]      -> shop.brennholzhartig.de
+# [NEW]      -> shopmaniacs-store.myshopify.com
+# [NEW]      -> zupro-handel.de

@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-09 17:42:20 UTC
+# Last update: 2026-12-10 19:19:20 UTC
 #
-# Total archived domains:    1334
-# New domains added today:   4
+# Total archived domains:    1345
+# New domains added today:   11
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -303,6 +303,7 @@
 ||derbyfahrrader.de^
 ||derkundenclub.com^
 ||dermavitalglow.com^
+||dethleffsen-brennholz.com^
 ||deutchshop24.de^
 ||deutsche-warentests.de^
 ||deutschemobel.com^
@@ -437,6 +438,7 @@
 ||festgeld-profis.de^
 ||festgeldtracker.us.com^
 ||feuer-und-holz.store^
+||feuerholz-sauerland.com^
 ||feuerholzexpress.de^
 ||feuerholzkiste.de^
 ||feuerholzliebe.de^
@@ -591,6 +593,7 @@
 ||heizoel-flink.de^
 ||heizoel-fuchs24.de^
 ||heizoel-genial.com^
+||heizoel-klassisch.com^
 ||heizoel-online.com^
 ||heizoel-preise.com^
 ||heizoel-welle.de^
@@ -617,6 +620,7 @@
 ||holz-wagner.com^
 ||holzbriketts-profi.de^
 ||holzcoins.com^
+||holzfeuerjosefus.de^
 ||holzfeuerlust.de^
 ||holzfurwinter.com^
 ||holzgluck.de^
@@ -670,6 +674,7 @@
 ||jcs-technologies.de^
 ||jcs-technologies24.com^
 ||jeehiova.com^
+||jenrich-holz.de^
 ||jette-handel.de^
 ||jh-machines-nord.com^
 ||jhagriconseil.com^
@@ -737,6 +742,7 @@
 ||klimacare24.shop^
 ||klimatmas.com^
 ||kmotorrad.de^
+||knuth-architektur.de^
 ||kochmeister.store^
 ||kopfhoererbasis.com^
 ||koppermuller-markt.de^
@@ -900,6 +906,7 @@
 ||ndb-shop.com^
 ||nebelrad.de^
 ||neology-stripe.de^
+||neoteq-one.com^
 ||nestleovae.com^
 ||nestmypad.com^
 ||netzpro.shop^
@@ -1090,8 +1097,11 @@
 ||selfsurprise-bremen.de^
 ||serenorstock.com^
 ||servicehanschen-kg.com^
+||shedrow.myshopify.com^
 ||shelterene.com^
 ||shevode.com^
+||shop.brennholzhartig.de^
+||shopmaniacs-store.myshopify.com^
 ||shopnory.de^
 ||shopunivers.de^
 ||shujuwang.de^
@@ -1341,4 +1351,5 @@
 ||zorilenta.com^
 ||zovrilo.com^
 ||zubehorizon.de^
+||zupro-handel.de^
 ||zvelonium.de^
