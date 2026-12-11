@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-10 19:19:20 UTC
+# Last update: 2026-12-11 20:32:41 UTC
 #
-# Total archived domains:    1345
-# New domains added today:   11
+# Total archived domains:    1346
+# New domains added today:   1
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -443,6 +443,7 @@
 ||feuerholzkiste.de^
 ||feuerholzliebe.de^
 ||feuerund-holz.de^
+||filstal-forst-ug.com^
 ||finbefund.de^
 ||findaten.de^
 ||finpruefer.de^
