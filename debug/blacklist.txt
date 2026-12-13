@@ -3,11 +3,7 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1346 historical domains from archive.
+# [INFO]    Loaded 1350 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 111 clean and validated domains on VZ page.
-# [STATS]   Identified 4 BRAND NEW domains! Updating files...
-# [NEW]      -> crimelawyer.de
-# [NEW]      -> ergokinder.de
-# [NEW]      -> getfuelback.de
-# [NEW]      -> rosenauer-recht.de
+# [INFO]    Found 108 clean and validated domains on VZ page.
+# [STATS]   No new domains found today. Archive is up-to-date. Skipping file updates.
