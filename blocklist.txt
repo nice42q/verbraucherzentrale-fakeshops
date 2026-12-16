@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-12 19:21:08 UTC
+# Last update: 2026-12-16 00:04:25 UTC
 #
-# Total archived domains:    1350
-# New domains added today:   4
+# Total archived domains:    1355
+# New domains added today:   5
 # -------------------------------------------
 #
 ||365tageedelmetall.de^
@@ -366,6 +366,7 @@
 ||elbtal-kids.de^
 ||electra-royal.de^
 ||electro-redeker.de^
+||electronics-meichelbock.com^
 ||elektriker-buchwald.de^
 ||elektriker-hoffmeyer.de^
 ||elektro-willi.de^
@@ -454,6 +455,7 @@
 ||fixardo.de^
 ||fixeklima.de^
 ||flexsugges.com^
+||flmarkt.de^
 ||flora-markt.de^
 ||florina-kaufen.de^
 ||flyerfahrrad.com^
@@ -1066,6 +1068,7 @@
 ||rundholz-uhlstaedt.de^
 ||rundholzdirekt.de^
 ||rundumstrikot.de^
+||saarbiber-brennholz.com^
 ||sabineheidelberg.de^
 ||sabrobrand.shop^
 ||sagewerkdumler.com^
@@ -1258,6 +1261,7 @@
 ||viewhaushaltswaren.shop^
 ||villause.com^
 ||villawuffgmbh.com^
+||viondeck.de^
 ||vircominfo.de^
 ||vircomtechnik.de^
 ||vision-velo.com^
@@ -1328,6 +1332,7 @@
 ||wmuwoebj.shop^
 ||wohnelva.de^
 ||wohnenideenalltag.com^
+||wolfgang-amadeus-apotheke-muenchen.de^
 ||wolle-weinreich-muehlhausen.de^
 ||wollewerk.com^
 ||wood-line24.de^
