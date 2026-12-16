@@ -2,12 +2,13 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-16 00:04:25 UTC
+# Last update: 2026-12-16 15:08:49 UTC
 #
-# Total archived domains:    1355
-# New domains added today:   5
+# Total archived domains:    1363
+# New domains added today:   8
 # -------------------------------------------
 #
+||1tab.de^
 ||365tageedelmetall.de^
 ||4-pfoten-freizeit.de^
 ||4m-reifen.com^
@@ -28,6 +29,7 @@
 ||aktioncode.com^
 ||aktivmaxx.com^
 ||albuni-24.de^
+||allbaushop.com^
 ||alpha3-gmbh.de^
 ||alskdrmo.shop^
 ||aluvea.de^
@@ -350,6 +352,7 @@
 ||ecoholz-gmbh.eu^
 ||econicosus.de^
 ||ecoworkss.store^
+||edelmetalle-mond.de^
 ||edelmetalle-web.de^
 ||edelmetallshop24.com^
 ||edelrhein-metalle.de^
@@ -503,6 +506,7 @@
 ||gartenpools24.shop^
 ||gartentechnikwelt.de^
 ||gartenundanhaenger.de^
+||gartenvero.myshopify.com^
 ||gascovert.com^
 ||gbr-office.de^
 ||gebrauchtwagengarching-sixt.de^
@@ -702,6 +706,7 @@
 ||kaffemaschinen.shop^
 ||kaffezone.de^
 ||kahla-official.com^
+||kahlade.com^
 ||kaimoro.de^
 ||kaiser-kauf.com^
 ||kaiserstadtcontainergmbh.de^
@@ -845,6 +850,7 @@
 ||maxtono.de^
 ||maycoffeehouse.shop^
 ||mayer-geraete24.de^
+||mbizsgfm.shop^
 ||mc-werkzeuge-ug.com^
 ||mediamarkt-gg.de^
 ||meifenspiel.com^
@@ -1218,6 +1224,7 @@
 ||torivano.shop^
 ||totsoo.com^
 ||touchedhome.shop^
+||tqkfdmzj.shop^
 ||trailer-master.de^
 ||transition-velo.com^
 ||treemexholz.de^
@@ -1356,6 +1363,7 @@
 ||zeols.com^
 ||zeraphino.com^
 ||zierfischebayer.de^
+||zmppt.com^
 ||znvzhsbw.shop^
 ||zoofaster.de^
 ||zorilenta.com^

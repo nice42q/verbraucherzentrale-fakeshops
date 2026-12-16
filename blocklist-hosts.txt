@@ -1,4 +1,5 @@
 # Verbraucherzentrale Fakeshop Blocklist - Hosts Format
+0.0.0.0 1tab.de
 0.0.0.0 365tageedelmetall.de
 0.0.0.0 4-pfoten-freizeit.de
 0.0.0.0 4m-reifen.com
@@ -19,6 +20,7 @@
 0.0.0.0 aktioncode.com
 0.0.0.0 aktivmaxx.com
 0.0.0.0 albuni-24.de
+0.0.0.0 allbaushop.com
 0.0.0.0 alpha3-gmbh.de
 0.0.0.0 alskdrmo.shop
 0.0.0.0 aluvea.de
@@ -341,6 +343,7 @@
 0.0.0.0 ecoholz-gmbh.eu
 0.0.0.0 econicosus.de
 0.0.0.0 ecoworkss.store
+0.0.0.0 edelmetalle-mond.de
 0.0.0.0 edelmetalle-web.de
 0.0.0.0 edelmetallshop24.com
 0.0.0.0 edelrhein-metalle.de
@@ -494,6 +497,7 @@
 0.0.0.0 gartenpools24.shop
 0.0.0.0 gartentechnikwelt.de
 0.0.0.0 gartenundanhaenger.de
+0.0.0.0 gartenvero.myshopify.com
 0.0.0.0 gascovert.com
 0.0.0.0 gbr-office.de
 0.0.0.0 gebrauchtwagengarching-sixt.de
@@ -693,6 +697,7 @@
 0.0.0.0 kaffemaschinen.shop
 0.0.0.0 kaffezone.de
 0.0.0.0 kahla-official.com
+0.0.0.0 kahlade.com
 0.0.0.0 kaimoro.de
 0.0.0.0 kaiser-kauf.com
 0.0.0.0 kaiserstadtcontainergmbh.de
@@ -836,6 +841,7 @@
 0.0.0.0 maxtono.de
 0.0.0.0 maycoffeehouse.shop
 0.0.0.0 mayer-geraete24.de
+0.0.0.0 mbizsgfm.shop
 0.0.0.0 mc-werkzeuge-ug.com
 0.0.0.0 mediamarkt-gg.de
 0.0.0.0 meifenspiel.com
@@ -1209,6 +1215,7 @@
 0.0.0.0 torivano.shop
 0.0.0.0 totsoo.com
 0.0.0.0 touchedhome.shop
+0.0.0.0 tqkfdmzj.shop
 0.0.0.0 trailer-master.de
 0.0.0.0 transition-velo.com
 0.0.0.0 treemexholz.de
@@ -1347,6 +1354,7 @@
 0.0.0.0 zeols.com
 0.0.0.0 zeraphino.com
 0.0.0.0 zierfischebayer.de
+0.0.0.0 zmppt.com
 0.0.0.0 znvzhsbw.shop
 0.0.0.0 zoofaster.de
 0.0.0.0 zorilenta.com

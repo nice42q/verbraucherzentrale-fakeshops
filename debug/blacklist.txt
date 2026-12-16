@@ -3,12 +3,15 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1350 historical domains from archive.
+# [INFO]    Loaded 1355 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 107 clean and validated domains on VZ page.
-# [STATS]   Identified 5 BRAND NEW domains! Updating files...
-# [NEW]      -> electronics-meichelbock.com
-# [NEW]      -> flmarkt.de
-# [NEW]      -> saarbiber-brennholz.com
-# [NEW]      -> viondeck.de
-# [NEW]      -> wolfgang-amadeus-apotheke-muenchen.de
+# [INFO]    Found 99 clean and validated domains on VZ page.
+# [STATS]   Identified 8 BRAND NEW domains! Updating files...
+# [NEW]      -> 1tab.de
+# [NEW]      -> allbaushop.com
+# [NEW]      -> edelmetalle-mond.de
+# [NEW]      -> gartenvero.myshopify.com
+# [NEW]      -> kahlade.com
+# [NEW]      -> mbizsgfm.shop
+# [NEW]      -> tqkfdmzj.shop
+# [NEW]      -> zmppt.com
