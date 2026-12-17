@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-16 15:08:49 UTC
+# Last update: 2026-12-17 10:49:42 UTC
 #
-# Total archived domains:    1363
-# New domains added today:   8
+# Total archived domains:    1367
+# New domains added today:   4
 # -------------------------------------------
 #
 ||1tab.de^
@@ -87,6 +87,7 @@
 ||aznshdxc.shop^
 ||b-chauffage.de^
 ||baboktransports.com^
+||bacharmohamed.com^
 ||backenundsuben.com^
 ||bagtrendshop.com^
 ||bahntechnik-garten.de^
@@ -610,6 +611,7 @@
 ||heizoel-zentrale.de^
 ||heizprohandel.com^
 ||heizwelt24.de^
+||hej-sanni-herne.de^
 ||hellhausgarten.com^
 ||helmuteco.com^
 ||helvaron.shop^
@@ -972,6 +974,7 @@
 ||otto-retouren.de^
 ||outdoorio.de^
 ||owernox.myshopify.com^
+||packabout.de^
 ||pagatxa.com^
 ||palorion.com^
 ||panelaeki.de^
@@ -1298,6 +1301,7 @@
 ||wampole.de^
 ||wampole.shop^
 ||wandtopay.com^
+||warmeholz.com^
 ||waschmaschinen-spezialist.de^
 ||wasser-kaiser.com^
 ||watch-zorlu.de^
