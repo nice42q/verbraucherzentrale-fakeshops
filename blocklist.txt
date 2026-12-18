@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-17 10:49:42 UTC
+# Last update: 2026-12-18 10:22:53 UTC
 #
-# Total archived domains:    1367
-# New domains added today:   4
+# Total archived domains:    1368
+# New domains added today:   1
 # -------------------------------------------
 #
 ||1tab.de^
@@ -925,6 +925,7 @@
 ||nestmypad.com^
 ||netzpro.shop^
 ||netzpunkt.myshopify.com^
+||netzwerkdirekt.de^
 ||neurotweinrabatt.com^
 ||nevari.de^
 ||newblue-tradingshop.com^
