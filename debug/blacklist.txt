@@ -3,8 +3,14 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1367 historical domains from archive.
+# [INFO]    Loaded 1368 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 94 clean and validated domains on VZ page.
-# [STATS]   Identified 1 BRAND NEW domains! Updating files...
-# [NEW]      -> netzwerkdirekt.de
+# [INFO]    Found 101 clean and validated domains on VZ page.
+# [STATS]   Identified 7 BRAND NEW domains! Updating files...
+# [NEW]      -> chiemgaupellets.com
+# [NEW]      -> goldverkauf-edel.de
+# [NEW]      -> kinzel-versand.de
+# [NEW]      -> klein-brennstoffe.com
+# [NEW]      -> krauel-vertrieb.shop
+# [NEW]      -> pellets-gmbh24.de
+# [NEW]      -> trelvosyssarl.com

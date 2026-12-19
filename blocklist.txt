@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-18 10:22:53 UTC
+# Last update: 2026-12-19 09:54:09 UTC
 #
-# Total archived domains:    1368
-# New domains added today:   1
+# Total archived domains:    1375
+# New domains added today:   7
 # -------------------------------------------
 #
 ||1tab.de^
@@ -227,6 +227,7 @@
 ||charentesalliance.com^
 ||charj7.myshopify.com^
 ||charlotte-sydney.com^
+||chiemgaupellets.com^
 ||chipgalaxy.de^
 ||chleaguy.com^
 ||cibomat.com^
@@ -542,6 +543,7 @@
 ||goldhandel-richter.de^
 ||goldstern-elektro.com^
 ||goldtanne.de^
+||goldverkauf-edel.de^
 ||golfnavi.shop^
 ||gomel-24.de^
 ||gomell-24.de^
@@ -741,12 +743,14 @@
 ||kickhoodies.de^
 ||kiezstoff.shop^
 ||kingtcg.shop^
+||kinzel-versand.de^
 ||kirchner-rechtsanwaelte.de^
 ||kirschservices.de^
 ||kitchenfives.myshopify.com^
 ||kkz-insolvenz.de^
 ||kkz-insolvenzrecht.de^
 ||klangaeder.com^
+||klein-brennstoffe.com^
 ||kleinaberfein-jessi.de^
 ||kleinre.myshopify.com^
 ||klenkholzag.de^
@@ -763,6 +767,7 @@
 ||kosecikva.com^
 ||kraftfahrrad.de^
 ||kramertechnik.de^
+||krauel-vertrieb.shop^
 ||kraus-anwaelte.de^
 ||kreative-zukunft.com^
 ||kreativebodenbelage.com^
@@ -989,6 +994,7 @@
 ||pelletmarkts.de^
 ||pelletpoint77gmbh.de^
 ||pellets-anhanger-premium.de^
+||pellets-gmbh24.de^
 ||pellets-maschinen.de^
 ||pelloggmbh.de^
 ||pepestiershop.com^
@@ -1233,6 +1239,7 @@
 ||transition-velo.com^
 ||treemexholz.de^
 ||trekkinggearwarehouse.com^
+||trelvosyssarl.com^
 ||trikotfc.com^
 ||trivanode.com^
 ||try.homepromag.com^

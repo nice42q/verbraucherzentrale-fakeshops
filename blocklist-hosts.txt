@@ -218,6 +218,7 @@
 0.0.0.0 charentesalliance.com
 0.0.0.0 charj7.myshopify.com
 0.0.0.0 charlotte-sydney.com
+0.0.0.0 chiemgaupellets.com
 0.0.0.0 chipgalaxy.de
 0.0.0.0 chleaguy.com
 0.0.0.0 cibomat.com
@@ -533,6 +534,7 @@
 0.0.0.0 goldhandel-richter.de
 0.0.0.0 goldstern-elektro.com
 0.0.0.0 goldtanne.de
+0.0.0.0 goldverkauf-edel.de
 0.0.0.0 golfnavi.shop
 0.0.0.0 gomel-24.de
 0.0.0.0 gomell-24.de
@@ -732,12 +734,14 @@
 0.0.0.0 kickhoodies.de
 0.0.0.0 kiezstoff.shop
 0.0.0.0 kingtcg.shop
+0.0.0.0 kinzel-versand.de
 0.0.0.0 kirchner-rechtsanwaelte.de
 0.0.0.0 kirschservices.de
 0.0.0.0 kitchenfives.myshopify.com
 0.0.0.0 kkz-insolvenz.de
 0.0.0.0 kkz-insolvenzrecht.de
 0.0.0.0 klangaeder.com
+0.0.0.0 klein-brennstoffe.com
 0.0.0.0 kleinaberfein-jessi.de
 0.0.0.0 kleinre.myshopify.com
 0.0.0.0 klenkholzag.de
@@ -754,6 +758,7 @@
 0.0.0.0 kosecikva.com
 0.0.0.0 kraftfahrrad.de
 0.0.0.0 kramertechnik.de
+0.0.0.0 krauel-vertrieb.shop
 0.0.0.0 kraus-anwaelte.de
 0.0.0.0 kreative-zukunft.com
 0.0.0.0 kreativebodenbelage.com
@@ -980,6 +985,7 @@
 0.0.0.0 pelletmarkts.de
 0.0.0.0 pelletpoint77gmbh.de
 0.0.0.0 pellets-anhanger-premium.de
+0.0.0.0 pellets-gmbh24.de
 0.0.0.0 pellets-maschinen.de
 0.0.0.0 pelloggmbh.de
 0.0.0.0 pepestiershop.com
@@ -1224,6 +1230,7 @@
 0.0.0.0 transition-velo.com
 0.0.0.0 treemexholz.de
 0.0.0.0 trekkinggearwarehouse.com
+0.0.0.0 trelvosyssarl.com
 0.0.0.0 trikotfc.com
 0.0.0.0 trivanode.com
 0.0.0.0 try.homepromag.com
