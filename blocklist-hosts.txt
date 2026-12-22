@@ -183,6 +183,7 @@
 0.0.0.0 brennstoffportal.de
 0.0.0.0 brettspielmeister.shop
 0.0.0.0 brewheaven.shop
+0.0.0.0 brikettsdirekt.de
 0.0.0.0 brinkmann-mode.de
 0.0.0.0 brookssale.store
 0.0.0.0 bst-werkzeuge.de
@@ -368,6 +369,7 @@
 0.0.0.0 elektro-willi.de
 0.0.0.0 elektrocenters.de
 0.0.0.0 elektrodan.com
+0.0.0.0 elektrovento.de
 0.0.0.0 elendro.com
 0.0.0.0 ellesses.de
 0.0.0.0 elwenkoffer.de
@@ -608,6 +610,7 @@
 0.0.0.0 hellhausgarten.com
 0.0.0.0 helmuteco.com
 0.0.0.0 helvaron.shop
+0.0.0.0 henntechnik.de
 0.0.0.0 hensel-markt.com
 0.0.0.0 herzstueckkueche.de
 0.0.0.0 heudorfer-fahrradladen.de

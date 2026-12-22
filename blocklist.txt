@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-19 09:54:09 UTC
+# Last update: 2026-12-22 11:06:02 UTC
 #
-# Total archived domains:    1375
-# New domains added today:   7
+# Total archived domains:    1378
+# New domains added today:   3
 # -------------------------------------------
 #
 ||1tab.de^
@@ -192,6 +192,7 @@
 ||brennstoffportal.de^
 ||brettspielmeister.shop^
 ||brewheaven.shop^
+||brikettsdirekt.de^
 ||brinkmann-mode.de^
 ||brookssale.store^
 ||bst-werkzeuge.de^
@@ -377,6 +378,7 @@
 ||elektro-willi.de^
 ||elektrocenters.de^
 ||elektrodan.com^
+||elektrovento.de^
 ||elendro.com^
 ||ellesses.de^
 ||elwenkoffer.de^
@@ -617,6 +619,7 @@
 ||hellhausgarten.com^
 ||helmuteco.com^
 ||helvaron.shop^
+||henntechnik.de^
 ||hensel-markt.com^
 ||herzstueckkueche.de^
 ||heudorfer-fahrradladen.de^
