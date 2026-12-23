@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-22 11:06:02 UTC
+# Last update: 2026-12-23 11:14:31 UTC
 #
-# Total archived domains:    1378
-# New domains added today:   3
+# Total archived domains:    1382
+# New domains added today:   4
 # -------------------------------------------
 #
 ||1tab.de^
@@ -753,6 +753,7 @@
 ||kkz-insolvenz.de^
 ||kkz-insolvenzrecht.de^
 ||klangaeder.com^
+||kleiderschatz.com^
 ||klein-brennstoffe.com^
 ||kleinaberfein-jessi.de^
 ||kleinre.myshopify.com^
@@ -1197,6 +1198,7 @@
 ||strafverteidigerbuero-dortmund.de^
 ||strobllandmaschinen.de^
 ||strollerstepbase.com^
+||sturmius-dehm-brennholz.de^
 ||stylemarketz.com^
 ||suessegenuss.com^
 ||sufrema-kaufen.de^
@@ -1224,6 +1226,7 @@
 ||thegentlemenstore.de^
 ||theisentransports.com^
 ||thevintagefactory.de^
+||thio-store.com^
 ||tickgreen.net^
 ||tischlereijache-shop.de^
 ||tkmatt.com^
@@ -1251,6 +1254,7 @@
 ||twinlaze.store^
 ||uaxmncug.shop^
 ||ufheimwerker-de.com^
+||uhland-tools.com^
 ||uhrenchecker.de^
 ||ulmgmbh.com^
 ||unico-studio.com^
