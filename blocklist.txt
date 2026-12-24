@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: Verbraucherzentrale Fakeshops
 # Source: https://warnung.fakeshop-finder.de/
 # Pi-hole Source: https://github.com/nice42q/verbraucherzentrale-fakeshops
-# Last update: 2026-12-23 11:14:31 UTC
+# Last update: 2026-12-24 11:13:50 UTC
 #
-# Total archived domains:    1382
-# New domains added today:   4
+# Total archived domains:    1389
+# New domains added today:   7
 # -------------------------------------------
 #
 ||1tab.de^
@@ -418,6 +418,7 @@
 ||expresskaminholz24.de^
 ||extralangrotary.com^
 ||ezigaretteplus.com^
+||fagusshop.com^
 ||fahrklarheit.de^
 ||fahrrad-zukunft.de^
 ||fahrradbulls.com^
@@ -715,6 +716,7 @@
 ||kahla-official.com^
 ||kahlade.com^
 ||kaimoro.de^
+||kaiser-dresden.com^
 ||kaiser-kauf.com^
 ||kaiserstadtcontainergmbh.de^
 ||kalkar-handel.com^
@@ -722,6 +724,7 @@
 ||kami-holz.de^
 ||kaminexpertstore.com^
 ||kaminholz-wohnort.com^
+||kaminholzfritz.eu^
 ||kaminholzhalstenbekgmbh.com^
 ||kaminholzliebe.com^
 ||kaminoland.de^
@@ -952,6 +955,7 @@
 ||northkayak.de^
 ||norvahaus.de^
 ||novambients.de^
+||novitario.com^
 ||nowfahrrad.de^
 ||nqior.shop^
 ||numarver-muenzen.com^
@@ -1070,6 +1074,7 @@
 ||ridelbergu.de^
 ||riedelweinglaser.de^
 ||rihhlkuk.shop^
+||riimtex.com^
 ||riley-vancouver.com^
 ||rileyheftman.shop^
 ||ripob.com^
@@ -1084,6 +1089,7 @@
 ||rostock-scooter.de^
 ||rovlier.com^
 ||rqhtyztv.shop^
+||ru-hix.shop^
 ||rudolphmaschine.de^
 ||rundholz-uhlstaedt.de^
 ||rundholzdirekt.de^
@@ -1325,6 +1331,7 @@
 ||weikershem.de^
 ||weinlandhub.com^
 ||weldora.de^
+||wellness-kabinen.de^
 ||welttrikot.com^
 ||wensauer-holz.com^
 ||werkelio.de^

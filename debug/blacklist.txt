@@ -3,11 +3,14 @@
 # ==============================================================================
 #
 # [SYSTEM]  VZ Fakeshop Pipeline execution triggered.
-# [INFO]    Loaded 1378 historical domains from archive.
+# [INFO]    Loaded 1382 historical domains from archive.
 # [SYSTEM]  Fetching VZ warnings from https://warnung.fakeshop-finder.de/ ...
-# [INFO]    Found 77 clean and validated domains on VZ page.
-# [STATS]   Identified 4 BRAND NEW domains! Updating files...
-# [NEW]      -> kleiderschatz.com
-# [NEW]      -> sturmius-dehm-brennholz.de
-# [NEW]      -> thio-store.com
-# [NEW]      -> uhland-tools.com
+# [INFO]    Found 70 clean and validated domains on VZ page.
+# [STATS]   Identified 7 BRAND NEW domains! Updating files...
+# [NEW]      -> fagusshop.com
+# [NEW]      -> kaiser-dresden.com
+# [NEW]      -> kaminholzfritz.eu
+# [NEW]      -> novitario.com
+# [NEW]      -> riimtex.com
+# [NEW]      -> ru-hix.shop
+# [NEW]      -> wellness-kabinen.de
